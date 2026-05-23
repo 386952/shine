@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft Yahei", sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    padding: 30px;
+}
+
+/* 简历整体外框 */
+.resume-box {
+    width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    border: 2px solid #4068a3;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+/* 基础信息三列布局 */
+.base-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 25px;
+}
+
+.info-col1, .info-col2 {
+    width: 32%;
+    line-height: 2.2;
+    font-size: 15px;
+}
+
+.info-photo {
+    width: 28%;
+    text-align: center;
+}
+
+.info-photo img {
+    width: 130px;
+    height: 170px;
+    border: 1px solid #999;
+    object-fit: cover;
+}
+
+/* 通用模块样式 */
+.module {
+    margin-bottom: 22px;
+    border: 1px solid #d0d8e3;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.module-title {
+    font-size: 18px;
+    color: #2c4b80;
+    border-left: 4px solid #4068a3;
+    padding-left: 10px;
+    margin-bottom: 12px;
+}
+
+/* 条目列表 */
+.content-list {
+    padding-left: 20px;
+    line-height: 1.8;
+    font-size: 14.5px;
+}
+
+/* 视频容器 */
+.video-box {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px dashed #b4c4d8;
+    border-radius: 4px;
+}
